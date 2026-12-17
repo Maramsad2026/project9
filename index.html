@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة مهامي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>قائمة مهامي</h1>
+            <p>كن منظماً ومنتجاً</p>
+        </header>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput"
+                placeholder="ما المهمة التي تريد إنجازها؟"
+                required>
+
+            <button type="submit" class="add-btn">
+                إضافة
+            </button>
+        </form>
+
+        <section class="controls">
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">
+                    الكل
+                </button>
+
+                <button class="filter" data-filter="active">
+                    النشطة
+                </button>
+
+                <button class="filter" data-filter="completed">
+                    المكتملة
+                </button>
+            </div>
+
+            <button id="clearCompleted">
+                حذف المكتملة
+            </button>
+
+        </section>
+
+        <ul id="taskList"></ul>
+
+        <div id="emptyMessage" class="empty-message">
+            <span class="empty-icon">☑</span>
+            <p>لا توجد مهام بعد. أضف مهمة من الأعلى!</p>
+        </div>
+
+        <footer>
+            المهام المتبقية:
+            <span id="taskCount">0</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
